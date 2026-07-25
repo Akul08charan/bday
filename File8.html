@@ -1,0 +1,89 @@
+<html>
+    <head>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+     background-image: url('bday.png');
+      text-align: center;
+      padding: 30px;
+    }
+    h1 { color: rgb(255, 1, 230); }
+    button {
+      background: rgb(238, 255, 0);
+      color: rgb(0, 4, 250);
+      padding: 10px 25px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    div {
+     
+      width: 280px;
+      margin: 6px auto;
+      padding: 8px 12px;
+      text-align: left;
+      border-radius: 6px;
+      background-image: linear-gradient(to right, rgb(0, 251, 255) , rgb(255, 0, 0));
+    }
+  </style>
+
+    </head>
+    <body>
+ <h1>My birthay countdown🥳🎂🎉</h1>
+<button onclick="showprofile()">Click to see🎉 </button>
+        <div>name:<span id="name"></span></div>
+           <div>when:<span id="score"></span></div>
+           <div>next age:<span id="record"></span></div>
+           <div>what i am:<span id="rank"></span></div>
+           <div>greetings:<span id="greetings"></span></div>
+           
+        <script>
+function showprofile(){
+       let name   = "Akul";
+       let myscore =12;
+    let highscore  =13;
+   let nextage =13
+    let isTopScore = myscore == highscore;
+
+    let rank;
+    if(myscore >=18){
+        rank ="adult🧑🏻";
+    }
+    else if(myscore >= 15){
+        rank="teen👦🏻";
+    }
+    else{
+        rank = "kid🧒🏻";
+    }
+
+    let hour = new Date().getDate();
+    let greeting;
+    if(hour=31/7/2026){
+  greeting="birthday time🎂🎉🎉🎉🥳"
+    }
+   else if(hour<31/7/2026){
+    greeting ="nearly there🥳";
+}else if (hour<30/6/2026){
+        greeting="1 month😔";
+    }else{
+        greeting="long wait⌚😥"
+    }
+
+    
+    document.getElementById("name").innerHTML = name;
+
+document.getElementById("score").innerHTML = myscore + " to " + highscore;
+
+document.getElementById("record").innerHTML = isTopScore;
+
+document.getElementById("rank").innerHTML = rank;
+
+document.getElementById("greetings").innerHTML = greeting;
+
+
+}
+
+
+        </script>
+    </body>
+</html>
